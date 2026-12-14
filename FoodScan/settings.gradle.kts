@@ -20,5 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "FoodScan"
-include(":app")
- 
+include(":app", ":domain", ":data")

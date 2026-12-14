@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-import ru.mirea.khrechko.foodscan.data.network.NetworkException;
+import ru.mirea.khrechko.foodscan.domain.exceptions.NetworkException;
 import ru.mirea.khrechko.foodscan.domain.FindProductByBarcodeUseCase;
 import ru.mirea.khrechko.foodscan.domain.GetFavoritesUseCase;
 import ru.mirea.khrechko.foodscan.domain.GetProductCatalogUseCase;

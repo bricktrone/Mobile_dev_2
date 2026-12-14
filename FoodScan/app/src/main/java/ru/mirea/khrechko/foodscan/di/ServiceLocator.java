@@ -5,10 +5,9 @@ import android.content.Context;
 import ru.mirea.khrechko.foodscan.data.auth.FirebaseAuthSource;
 import ru.mirea.khrechko.foodscan.data.network.NetworkApi;
 import ru.mirea.khrechko.foodscan.data.repository.AuthRepositoryImpl;
-import ru.mirea.khrechko.foodscan.data.repository.FavoriteRepositoryImpl;
+import ru.mirea.khrechko.foodscan.data.repository.FavoriteRepositoryFactory;
 import ru.mirea.khrechko.foodscan.data.repository.ProductRepositoryImpl;
 import ru.mirea.khrechko.foodscan.data.repository.RecognitionRepositoryImpl;
-import ru.mirea.khrechko.foodscan.data.room.FoodScanDatabase;
 import ru.mirea.khrechko.foodscan.data.storage.SharedPrefUserStorage;
 import ru.mirea.khrechko.foodscan.domain.repository.AuthRepository;
 import ru.mirea.khrechko.foodscan.domain.repository.FavoriteRepository;
@@ -26,7 +25,7 @@ public final class ServiceLocator {
         Context app = context.getApplicationContext();
         authRepository = new AuthRepositoryImpl(new FirebaseAuthSource(), new SharedPrefUserStorage(app));
         productRepository = new ProductRepositoryImpl(new NetworkApi());
-        favoriteRepository = new FavoriteRepositoryImpl(FoodScanDatabase.getInstance(app));
+        favoriteRepository = FavoriteRepositoryFactory.create(app);
         recognitionRepository = new RecognitionRepositoryImpl(app);
     }
 

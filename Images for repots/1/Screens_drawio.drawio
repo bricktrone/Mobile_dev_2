@@ -1,0 +1,175 @@
+<mxfile host="app.diagrams.net" agent="OpenAI">
+  <diagram id="foodscan-architecture" name="FoodScan Architecture">
+    <mxGraphModel dx="2049" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1220" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="swimlane;startSize=0;horizontal=0;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF3CC;swimlaneFillColor=#FFF3CC;strokeColor=#D6B45A;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="340" width="1744" x="28" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="swimlane;startSize=0;horizontal=0;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF3CC;swimlaneFillColor=#FFF3CC;strokeColor=#D6B45A;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="342" width="1744" x="28" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="swimlane;startSize=0;horizontal=0;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF3CC;swimlaneFillColor=#FFF3CC;strokeColor=#D6B45A;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="432" width="1744" x="28" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#20242A;" value="Domain" vertex="1">
+          <mxGeometry height="42" width="220" x="58" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#20242A;" value="Presentation" vertex="1">
+          <mxGeometry height="42" width="300" x="58" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#20242A;" value="Data" vertex="1">
+          <mxGeometry height="42" width="120" x="58" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Зарегистрироваться" vertex="1">
+          <mxGeometry height="62" width="280" x="65" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Войти" vertex="1">
+          <mxGeometry height="62" width="280" x="412" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Выйти" vertex="1">
+          <mxGeometry height="62" width="280" x="760" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Просмотреть&lt;br&gt;профиль" vertex="1">
+          <mxGeometry height="62" width="280" x="1108" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Просмотреть каталог&lt;br&gt;продуктов" vertex="1">
+          <mxGeometry height="62" width="280" x="1455" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Найти продукт по&lt;br&gt;штрихкоду" vertex="1">
+          <mxGeometry height="62" width="280" x="65" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Распознать продукт по&lt;br&gt;фотографии" vertex="1">
+          <mxGeometry height="62" width="280" x="412" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Обработать&lt;br&gt;изображение" vertex="1">
+          <mxGeometry height="62" width="280" x="760" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Показать&lt;br&gt;результат" vertex="1">
+          <mxGeometry height="62" width="280" x="1108" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Добавить продукт&lt;br&gt;в избранное" vertex="1">
+          <mxGeometry height="62" width="280" x="1455" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Удалить продукт&lt;br&gt;из избранного" vertex="1">
+          <mxGeometry height="62" width="280" x="412" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Открыть продукт" vertex="1">
+          <mxGeometry height="62" width="280" x="760" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#20242A;align=center;verticalAlign=middle;" value="Просмотреть&lt;br&gt;избранное" vertex="1">
+          <mxGeometry height="62" width="280" x="1108" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="50" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Вход" vertex="1">
+          <mxGeometry height="58" width="232" x="50" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Войти&lt;br&gt;•&amp;nbsp; Зарегистрироваться" vertex="1">
+          <mxGeometry height="155" width="218" x="57" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="298" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Профиль" vertex="1">
+          <mxGeometry height="58" width="232" x="298" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Просмотреть профиль&lt;br&gt;•&amp;nbsp; Выйти" vertex="1">
+          <mxGeometry height="155" width="218" x="305" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="546" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Главный экран / Каталог" vertex="1">
+          <mxGeometry height="58" width="232" x="546" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Просмотреть каталог продуктов" vertex="1">
+          <mxGeometry height="155" width="218" x="553" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="794" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Поиск по штрихкоду" vertex="1">
+          <mxGeometry height="58" width="232" x="794" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Найти продукт по штрихкоду" vertex="1">
+          <mxGeometry height="155" width="218" x="801" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="1042" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Распознавание" vertex="1">
+          <mxGeometry height="58" width="232" x="1042" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Распознать продукт по фотографии&lt;br&gt;•&amp;nbsp; Показать результат" vertex="1">
+          <mxGeometry height="155" width="218" x="1049" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="1290" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Карточка продукта" vertex="1">
+          <mxGeometry height="58" width="232" x="1290" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Открыть продукт&lt;br&gt;•&amp;nbsp; Добавить продукт в избранное" vertex="1">
+          <mxGeometry height="155" width="218" x="1297" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="230" width="232" x="1538" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="Избранное" vertex="1">
+          <mxGeometry height="58" width="232" x="1538" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; Просмотреть избранное&lt;br&gt;•&amp;nbsp; Удалить продукт из избранного" vertex="1">
+          <mxGeometry height="155" width="218" x="1545" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="43" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="325" width="320" x="60" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="44" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="ProductDto" vertex="1">
+          <mxGeometry height="56" width="320" x="60" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; id&lt;br&gt;•&amp;nbsp; barcode&lt;br&gt;•&amp;nbsp; name&lt;br&gt;•&amp;nbsp; brand&lt;br&gt;•&amp;nbsp; imageUrl&lt;br&gt;•&amp;nbsp; ingredients&lt;br&gt;•&amp;nbsp; calories&lt;br&gt;•&amp;nbsp; proteins&lt;br&gt;•&amp;nbsp; fat" vertex="1">
+          <mxGeometry height="251" width="306" x="67" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="46" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="325" width="320" x="395" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="47" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="AuthUserDto" vertex="1">
+          <mxGeometry height="56" width="320" x="395" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="48" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; uid&lt;br&gt;•&amp;nbsp; email&lt;br&gt;•&amp;nbsp; displayName" vertex="1">
+          <mxGeometry height="251" width="306" x="402" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="49" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="325" width="320" x="730" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="50" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="FavoriteProductEntity" vertex="1">
+          <mxGeometry height="56" width="320" x="730" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="51" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; userId&lt;br&gt;•&amp;nbsp; productId&lt;br&gt;•&amp;nbsp; name&lt;br&gt;•&amp;nbsp; brand&lt;br&gt;•&amp;nbsp; imageUrl&lt;br&gt;•&amp;nbsp; ingredients&lt;br&gt;•&amp;nbsp; calories" vertex="1">
+          <mxGeometry height="251" width="306" x="737" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="52" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="325" width="320" x="1065" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="53" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="UserStorageModel" vertex="1">
+          <mxGeometry height="56" width="320" x="1065" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="54" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; uid&lt;br&gt;•&amp;nbsp; email&lt;br&gt;•&amp;nbsp; displayName&lt;br&gt;•&amp;nbsp; lastLoginMillis" vertex="1">
+          <mxGeometry height="251" width="306" x="1072" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="55" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#20242A;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#20242A;align=left;verticalAlign=top;spacing=10;" value="" vertex="1">
+          <mxGeometry height="325" width="320" x="1400" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="56" parent="1" style="rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#20242A;strokeWidth=1.1;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#20242A;align=center;verticalAlign=middle;" value="OpenFoodFactsApi response models" vertex="1">
+          <mxGeometry height="56" width="320" x="1400" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="57" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#20242A;spacing=8;" value="•&amp;nbsp; SearchResponse: products&lt;br&gt;•&amp;nbsp; ProductResponse: status, product&lt;br&gt;•&amp;nbsp; OpenFoodFactsProduct:&lt;br&gt;•&amp;nbsp;   code, productName, brands,&lt;br&gt;•&amp;nbsp;   imageFrontUrl, ingredientsText,&lt;br&gt;•&amp;nbsp;   nutriments&lt;br&gt;•&amp;nbsp; Nutriments:&lt;br&gt;•&amp;nbsp;   energyKcal100g, energyKcal,&lt;br&gt;•&amp;nbsp;   proteins100g, fat100g" vertex="1">
+          <mxGeometry height="251" width="306" x="1407" y="896" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
